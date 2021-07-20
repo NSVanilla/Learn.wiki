@@ -11,6 +11,10 @@
    - _Ingat ingat sa pagsasabi ng mga harsh words sa mga ibang miyembro, tandaan na hindi lahat ng tao ay pareparehas ang kapabilidad ng pag tanggap ng mga harsh na salita, at ang pag iintindi ng biro o hindi._
  - **6th - Off topic**
    - _Matutong din i balanse ang pag uusap tungkol sa mga hindi naman tumutugon sa ating Community at Server, hindi ko sinasabing bawal ang off topic sa server natin, ngunit wag lamang punuin ng off topic ang ating community._
+   - _May dapat na oras para sa mga usapan na hindi naman tungkol sa ating server, minecraft at community, yon ay_
+   - _Umaga: 10 hanggang 11 AM_
+   - _Hapon: 5 hanggang 6 PM_
+   - _Gabi: 10 hanggang 11 PM_
  - **7th - No NSFW**
    - _(Not Safe For Work), ano nga ba ang mga NSFW contents? ito ay ang mga pornography, lewd,hentai, nudity, gore, at dark jokes._
  - **8th - Bawal ang racist**
@@ -41,4 +45,4 @@
 - **9th - Unecessary Blocks**
    - _Wag kalatan ang spawn, nether at end dimension, kung hindi ka naman gagawa ng bahay o wala kang plano, wag kang lagay nang lagay ng walang kwentang blocks sa server._
    - _(Iche-check ko ang spawn, nether at end tuwing Monday)_
-- **10th - 
+
