@@ -15,6 +15,7 @@
    - _Umaga: 10 hanggang 11 AM_
    - _Hapon: 5 hanggang 6 PM_
    - _Gabi: 10 hanggang 11 PM_
+   - _Madaling araw: 12 hanggang 7 AM_
  - **7th - No NSFW**
    - _(Not Safe For Work), ano nga ba ang mga NSFW contents? ito ay ang mga pornography, lewd,hentai, nudity, gore, at dark jokes._
  - **8th - Bawal ang racist**
