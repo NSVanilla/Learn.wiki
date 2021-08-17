@@ -12,3 +12,5 @@
   - alias: `/here <player>`
 - `/tpaall <your ign>` - _Send a request to all online players to teleport to your current location._
 - `/tpaccept` - _to accept someone's any kind of teleportation request._
+- `/home <home name>` - _to teleport to the location you have set your home location._
+  - alias: `/h <home name>`
