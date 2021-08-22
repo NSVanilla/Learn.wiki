@@ -23,3 +23,7 @@
 - **Teleport Request Tutorial**
 
 - 1 - I-type ang command na ito kung nais mong mag teleport sa lokasyon ng player na papadalhan mo ng iyong teleport request `/tpa <player>`
+  - example: _`/tpa AXherous`_
+  - alias: _`/hi <player>`_
+
+  - _Paalala lang na hindi instant ang pag te-teleport, dahil sa receiver nakadepende ang teleport request mo kung ia-accept ba nila o ide-decline._
