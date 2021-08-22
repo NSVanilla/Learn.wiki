@@ -14,3 +14,12 @@
   - alias: _`/dh <home name>`_
 - PAALALA: Hanggang limang beses ka lamang maaring makapag gawa ng sethome, kahit saan.
 ***
+## Teleport Request
+- **Ang Teleport Request sa ating server ay normal at pwedeng gamitin kahit kailan, ngunit ito din ay may limitasyon.**
+- _ngunit ano nga ba talaga ang Teleport Request?, Ito ay ginagagamit kung gusto mong mag teleport sa lokasyon ng ibang online players sa loob ng server, ngunit kailangan mo muna ng kanilang acceptance kung tatanggapin nila ang Teleport Request mo, maari ka din na mag Teleport Request pero sila naman ang mapupunta sa lokasyon mo._
+***
+
+***
+- **Teleport Request Tutorial**
+
+- 1 - I-type ang command na ito kung nais mong mag teleport sa lokasyon ng player na papadalhan mo ng iyong teleport request `/tpa <player>`
